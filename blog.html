@@ -203,5 +203,61 @@ document.addEventListener('click', function(e) {
   }
 });
 </script>
+
+<!-- Snow effect -->
+<script>
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var canvas = document.createElement('canvas');
+  canvas.style.cssText = 'position:fixed;inset:0;pointer-events:none;z-index:2147483647;';
+  document.body.appendChild(canvas);
+  var ctx = canvas.getContext('2d');
+  var W, H, flakes = [], t = 0;
+  function resize() {
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+    var n = Math.min(180, Math.max(60, Math.round(W * H / 16000)));
+    flakes = [];
+    for (var i = 0; i < n; i++) {
+      flakes.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        r: 0.8 + Math.random() * 2.4,
+        s: 0.4 + Math.random() * 0.9,
+        o: 0.35 + Math.random() * 0.55,
+        ph: Math.random() * Math.PI * 2
+      });
+    }
+  }
+  function draw() {
+    t += 0.004;
+    ctx.clearRect(0, 0, W, H);
+    var wind = Math.sin(t) * 0.4;
+    for (var i = 0; i < flakes.length; i++) {
+      var f = flakes[i];
+      f.y += f.s;
+      f.x += wind * f.r;
+      if (f.y > H + 4) { f.y = -4; f.x = Math.random() * W; }
+      if (f.x > W + 4) f.x = -4;
+      if (f.x < -4) f.x = W + 4;
+      ctx.globalAlpha = f.o;
+      ctx.fillStyle = '#ffffff';
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    animation = requestAnimationFrame(draw);
+  }
+  var animation = null;
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { cancelAnimationFrame(animation); animation = null; }
+    else if (animation === null) animation = requestAnimationFrame(draw);
+  });
+  window.addEventListener('resize', resize);
+  resize();
+  animation = requestAnimationFrame(draw);
+})();
+</script>
+<!-- /Snow effect -->
 </body>
 </html>
