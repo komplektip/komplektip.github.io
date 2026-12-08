@@ -4,9 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Карта ПВЗ Ozon, Вайлдберриз и Яндекс Маркета: как выбрать локацию для открытия пункта выдачи — КомплектИП</title>
-<meta name="description" content="Официальные карты ПВЗ для открытия пункта выдачи: карта секторов Вайлдберриз, карта зон Ozon и рекомендованные зоны Яндекс Маркета. Форматы, платежи, требования и пошаговый выбор локации.">
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
+<meta name="description" content="Карта свободных локаций ПВЗ: сектора Вайлдберриз на pvz.wb.ru, соты Ozon в кабинете партнёра, рекомендованные зоны Яндекс Маркета. Форматы пунктов, обеспечительные платежи, вознаграждение и алгоритм выбора зоны.">
+<script type="text/javascript" >
    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
    m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
@@ -19,282 +18,278 @@
    });
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/114339383" style="position:absolute; left:-9999px;" alt=""></div></noscript>
-<!-- /Yandex.Metrika counter -->
 <style>
 :root{
-  --bg:#0d1421; --bg2:#131c2e; --card:#18233a; --border:#243252;
-  --text:#e8ecf4; --muted:#9aa7bd; --accent:#f59e2d; --accent-dark:#c26e12;
-  --link:#f59e2d; --maxw:1160px;
+  --bg:#0d1421; --bg2:#111a2b; --card:#16223a; --card2:#1a2740;
+  --text:#dce4f2; --muted:#8fa0bd; --accent:#ffa938; --accent2:#ffb95e;
+  --link:#ffb95e; --border:#253352;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--bg);color:var(--text);font-family:'Segoe UI',Arial,sans-serif;line-height:1.65;font-size:17px}
-a{color:var(--link);text-decoration:none}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',Arial,sans-serif;line-height:1.65}
+a{color:var(--link)}
 a:hover{text-decoration:underline}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.container{max-width:1160px;margin:0 auto;padding:0 20px}
 
 /* HEADER */
-header{background:#0a101c;border-bottom:1px solid var(--border);padding:18px 0}
-.logo{font-size:24px;font-weight:800;letter-spacing:.5px}
+.site-header{background:#0a101c;border-bottom:1px solid var(--border);padding:18px 0}
+.logo{font-size:26px;font-weight:700;color:#fff;text-decoration:none}
 .logo span{color:var(--accent)}
-nav{display:flex;gap:28px;margin-top:12px;flex-wrap:wrap}
-nav a{color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:.8px}
-nav a:hover{color:var(--accent)}
+.site-nav{margin-top:12px;display:flex;gap:22px;flex-wrap:wrap}
+.site-nav a{color:var(--muted);text-decoration:none;font-size:15px}
+.site-nav a:hover{color:var(--accent)}
 
-/* BREADCRUMB + META */
-.crumbs{color:var(--muted);font-size:14px;padding:26px 0 6px}
-.meta{color:var(--muted);font-size:14px;padding:8px 0 18px;border-bottom:1px solid var(--border);margin-bottom:8px}
-.meta b{color:var(--accent)}
+/* BREADCRUMBS */
+.breadcrumbs{padding:22px 0 0;font-size:15px;color:var(--accent)}
+.breadcrumbs .arrow{color:var(--accent);margin-right:8px}
+.breadcrumbs a{color:var(--accent);text-decoration:none}
+.breadcrumbs a:hover{text-decoration:underline}
+.breadcrumbs .sep{color:var(--muted);margin:0 8px}
+.breadcrumbs .current{color:var(--accent)}
 
 /* HERO */
-h1{font-size:36px;line-height:1.25;margin:26px 0 16px;font-weight:800}
-.lead{font-size:19px;color:var(--muted);margin-bottom:26px}
-.lead b{color:var(--text)}
-.note{border-left:3px solid var(--accent);background:var(--bg2);padding:14px 18px;border-radius:0 8px 8px 0;color:var(--muted);font-size:15px;margin:20px 0}
+.updated{margin-top:18px;color:var(--muted);font-size:14px}
+h1{font-size:34px;line-height:1.25;margin:12px 0 18px;color:#fff}
+.lead{color:var(--text);font-size:17px;max-width:860px}
 
 /* STAT CARDS */
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:28px 0}
-.stat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px}
-.stat .num{color:var(--accent);font-size:28px;font-weight:800;margin-bottom:8px}
-.stat p{color:var(--muted);font-size:14.5px}
-.stat .src{display:block;margin-top:10px;font-size:12px;color:#6d7a93}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:30px 0 8px}
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px}
+.stat-num{font-size:26px;font-weight:700;color:var(--accent)}
+.stat-text{margin-top:8px;color:var(--text);font-size:14px}
+.stat-src{margin-top:10px;color:var(--muted);font-size:12px}
+
+.disclaimer{margin:18px 0 0;background:var(--card2);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:14px 18px;color:var(--muted);font-size:14px}
 
 /* LAYOUT */
-.layout{display:grid;grid-template-columns:240px 1fr;gap:40px;margin:30px 0}
-aside{position:sticky;top:20px;align-self:start;background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:18px}
-aside h4{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--accent);margin-bottom:12px}
-aside ol{list-style:none;counter-reset:toc}
-aside li{counter-increment:toc;margin:8px 0}
-aside li a{color:var(--muted);font-size:14.5px;display:block}
-aside li a:hover{color:var(--accent)}
-aside li a::before{content:counter(toc) ". ";color:var(--accent);font-weight:700}
-main{min-width:0}
+.layout{display:grid;grid-template-columns:250px 1fr;gap:40px;margin-top:36px}
+aside.toc{align-self:start;position:sticky;top:20px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+aside.toc h4{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}
+aside.toc ol{list-style:none;counter-reset:toc}
+aside.toc li{margin:7px 0;font-size:14px}
+aside.toc li a{color:var(--text);text-decoration:none}
+aside.toc li a:hover{color:var(--accent)}
+aside.toc .toc-num{color:var(--accent);margin-right:6px}
 
-/* SECTIONS */
-section{margin:46px 0}
-h2{font-size:27px;font-weight:800;margin-bottom:14px;padding-top:8px}
-h2 .tag{display:block;font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:1.2px;margin-bottom:6px}
-h3{font-size:20px;margin:26px 0 10px}
-p{margin:12px 0}
-ul{margin:12px 0 12px 22px}
-li{margin:6px 0}
+/* CONTENT */
+main h2{font-size:26px;color:#fff;margin:38px 0 14px;padding-top:10px}
+main h3{font-size:20px;color:var(--accent2);margin:26px 0 10px}
+main p{margin:12px 0}
+main ul,main ol{margin:12px 0 12px 22px}
+main li{margin:7px 0}
 
-/* STEP CARDS */
+/* TABLES */
+.table-wrap{overflow-x:auto;margin:18px -20px;padding:0 20px}
+@media(min-width:561px){.table-wrap{margin:18px 0;padding:0}}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--border);border-radius:10px;min-width:520px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--border);font-size:14.5px}
+th{color:var(--accent);font-weight:600;background:var(--card2)}
+tr:last-child td{border-bottom:none}
+
+/* STEPS */
 .steps{counter-reset:step;margin:18px 0}
-.step{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px 16px 66px;margin:12px 0;position:relative}
-.step::before{counter-increment:step;content:counter(step);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#141414;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
-.step b{display:block;margin-bottom:4px}
+.step{display:flex;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin:12px 0}
+.step::before{counter-increment:step;content:counter(step);flex:0 0 36px;height:36px;border-radius:50%;background:var(--accent);color:#0d1421;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step-body{flex:1}
+.step-title{font-weight:600;color:#fff;margin-bottom:4px}
 
-/* TABLE */
-.tblwrap{overflow-x:auto;margin:18px 0}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
-th{background:var(--bg2);color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:.6px}
-td:first-child{font-weight:700;white-space:nowrap}
+/* MISC */
+.note{background:var(--card2);border-radius:10px;padding:14px 18px;margin:16px 0;color:var(--text);font-size:15px}
+.note b{color:var(--accent)}
+details{background:var(--card);border:1px solid var(--border);border-radius:10px;margin:10px 0;padding:14px 18px}
+summary{cursor:pointer;color:#fff;font-weight:600}
+details p{margin-top:10px;color:var(--text)}
 
-/* BADGES + BOXES */
-.badge{display:inline-block;background:rgba(245,158,45,.14);color:var(--accent);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:4px 12px;border-radius:20px;margin-bottom:10px}
-.warn{background:var(--bg2);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:14px 18px;margin:16px 0;color:var(--muted)}
-.warn b{color:var(--text)}
-
-/* FAQ */
-details{background:var(--card);border:1px solid var(--border);border-radius:10px;margin:10px 0;padding:0}
-summary{padding:14px 18px;font-weight:700;cursor:pointer}
-summary:hover{color:var(--accent)}
-details p{padding:0 18px 14px;color:var(--muted)}
-
-/* SOURCES + SEE ALSO */
-.sources{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:20px;margin:30px 0}
-.sources h2{font-size:20px;margin-bottom:10px}
-.sources li{color:var(--muted);font-size:14.5px}
-.alsoread{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:20px 0}
-.ar-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px}
-.ar-card h3{margin:8px 0 10px;font-size:18px}
-.ar-card p{color:var(--muted);font-size:14.5px;margin-bottom:12px}
+/* READ ALSO */
+.read-also{margin-top:44px}
+.ra-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;margin:14px 0}
+.ra-tag{color:var(--accent);font-size:12px;letter-spacing:1px;text-transform:uppercase}
+.ra-card h3{margin:8px 0 6px;font-size:19px}
+.ra-card h3 a{color:#fff;text-decoration:none}
+.ra-card h3 a:hover{color:var(--accent)}
+.ra-card p{color:var(--muted);font-size:14.5px;margin:6px 0 10px}
+.ra-link{color:var(--accent);font-weight:600;text-decoration:none;font-size:15px}
 
 /* FOOTER */
-footer{clear:both;background:#0a101c;border-top:1px solid var(--border);margin-top:60px;padding:34px 0;text-align:center}
-footer .f1{color:var(--muted);font-size:15px}
-footer .f1 a{color:var(--accent);text-decoration:underline}
-footer .f2{color:#5b6880;font-size:13px;margin-top:12px}
+.site-footer{clear:both;background:#0a101c;border-top:1px solid var(--border);margin-top:56px;padding:26px 0;text-align:center}
+.site-footer .container{display:block}
+.foot-links{font-size:15px;color:var(--muted)}
+.foot-links a{color:var(--accent);text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
+.foot-links .sep{color:var(--muted);margin:0 8px}
+.foot-copy{margin-top:10px;color:var(--muted);font-size:13px}
 
-@media(max-width:900px){
-  .layout{grid-template-columns:1fr}
-  aside{position:static}
-  h1{font-size:27px}
-  h2{font-size:22px}
-  nav{gap:16px}
+/* RESPONSIVE */
+@media(max-width:960px){
+  .layout{grid-template-columns:1fr;gap:24px}
+  aside.toc{position:static}
+  h1{font-size:28px}
+  main h2{font-size:23px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .stats{grid-template-columns:1fr}
+  h1{font-size:24px}
+  main h2{font-size:21px}
+  main h3{font-size:18px}
+  .site-nav{gap:14px}
+  .container{padding:0 16px}
 }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <div class="logo">Комплект<span>ИП</span></div>
-    <nav>
-      <a href="#ozon">Ozon</a>
-      <a href="#wb">Вайлдберриз</a>
-      <a href="#ym">Яндекс Маркет</a>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="https://komplektip.ru">Комплект<span>ИП</span></a>
+    <nav class="site-nav">
+      <a href="https://komplektip.ru/pvz-ozon-2026.html">Ozon</a>
+      <a href="https://komplektip.ru/pvz-wildberries-gaid-2026.html">Вайлдберриз</a>
+      <a href="https://komplektip.ru/pvz-yandex-market-2026.html">Яндекс Маркет</a>
       <a href="#compare">Сравнение</a>
       <a href="#faq">Вопросы</a>
     </nav>
   </div>
 </header>
 
-<div class="wrap">
-  <div class="crumbs">На главную · Блог · Карта ПВЗ</div>
-  <div class="meta">Обновлено: <b>декабрь 2026</b> · по официальным картам локаций Ozon, Вайлдберриз и Яндекс Маркета</div>
+<div class="container">
+  <div class="breadcrumbs">
+    <span class="arrow">&#8592;</span><a href="https://komplektip.ru">На главную</a><span class="sep">·</span><a href="https://komplektip.ru/blog.html">Блог</a><span class="sep">·</span><span class="current">Карта ПВЗ</span>
+  </div>
 
+  <p class="updated">Обновлено: декабрь 2026 · по официальным картам локаций Ozon, Вайлдберриз и Яндекс Маркета</p>
   <h1>Карта ПВЗ Ozon, Вайлдберриз и Яндекс Маркета: как выбрать локацию для открытия пункта выдачи</h1>
-  <p class="lead">Карта ПВЗ для предпринимателя — это не схема города с точками доставки, а <b>карта свободных и приоритетных зон</b>, где площадка приглашает открыть новый пункт выдачи. У каждой из трёх площадок свой инструмент: сектора у Вайлдберриз, соты у Ozon и рекомендованные зоны у Яндекс Маркета. Разбираем, как читать каждую карту, какие форматы пунктов существуют и как выбрать локацию без ошибок.</p>
+  <p class="lead">Карта ПВЗ для предпринимателя — это не схема города с точками доставки, а карта свободных и приоритетных зон, где площадка приглашает открыть новый пункт выдачи. У каждой из трёх площадок свой инструмент: сектора у Вайлдберриз, соты у Ozon и рекомендованные зоны у Яндекс Маркета. Разбираем, как читать каждую карту, какие форматы пунктов существуют и как выбрать локацию без ошибок.</p>
 
   <div class="stats">
-    <div class="stat">
-      <div class="num">3 карты</div>
-      <p>официальные инструменты выбора локации — по одному у каждой площадки</p>
-      <span class="src">pvz.wb.ru, partner.ozon.ru, logistics.market.yandex.ru</span>
+    <div class="stat-card">
+      <div class="stat-num">3 карты</div>
+      <div class="stat-text">официальные инструменты выбора локации — по одному у каждой площадки</div>
+      <div class="stat-src">pvz.wb.ru, partner.ozon.ru, logistics.market.yandex.ru</div>
     </div>
-    <div class="stat">
-      <div class="num">50 000 ₽</div>
-      <p>обеспечительный платёж за стандартный ПВЗ Вайлдберриз — возвращается после открытия точки</p>
-      <span class="src">pvz.wb.ru</span>
+    <div class="stat-card">
+      <div class="stat-num">50 000 &#8381;</div>
+      <div class="stat-text">обеспечительный платёж за стандартный ПВЗ Вайлдберриз — возвращается при открытии точки за 30 дней</div>
+      <div class="stat-src">pvz.wb.ru</div>
     </div>
-    <div class="stat">
-      <div class="num">до 250 ₽</div>
-      <p>потолок вознаграждения за товар у Ozon и Яндекс Маркета в 2026 году</p>
-      <span class="src">docs.ozon.ru, logistics.market.yandex.ru</span>
+    <div class="stat-card">
+      <div class="stat-num">до 250 &#8381;</div>
+      <div class="stat-text">потолок вознаграждения за товар у Ozon и Яндекс Маркета в 2026 году</div>
+      <div class="stat-src">docs.ozon.ru, logistics.market.yandex.ru</div>
     </div>
-    <div class="stat">
-      <div class="num">250 м</div>
-      <p>минимальная дистанция между пунктами выдачи Ozon внутри одной зоны</p>
-      <span class="src">docs.ozon.ru</span>
+    <div class="stat-card">
+      <div class="stat-num">250 м</div>
+      <div class="stat-text">минимальная дистанция между пунктами выдачи Ozon внутри одной зоны</div>
+      <div class="stat-src">docs.ozon.ru</div>
     </div>
   </div>
 
-  <div class="note">Условия партнёрских программ меняются несколько раз в год. Перед подачей заявки сверяйте цифры с офертой и личным кабинетом партнёра — статья даёт общую картину по состоянию на декабрь 2026 года.</div>
+  <div class="disclaimer">Условия партнёрских программ меняются несколько раз в год. Перед подачей заявки сверяйте цифры с офертой и личным кабинетом партнёра — статья даёт общую картину по состоянию на декабрь 2026 года.</div>
 
   <div class="layout">
-    <aside>
+    <aside class="toc">
       <h4>Содержание</h4>
       <ol>
-        <li><a href="#what">Что такое карта ПВЗ для открытия</a></li>
-        <li><a href="#wb">Карта ПВЗ Вайлдберриз</a></li>
-        <li><a href="#ozon">Карта ПВЗ Ozon</a></li>
-        <li><a href="#ym">Карта ПВЗ Яндекс Маркета</a></li>
-        <li><a href="#compare">Сравнение площадок</a></li>
-        <li><a href="#algorithm">Алгоритм выбора локации</a></li>
-        <li><a href="#mistakes">Ошибки при выборе зоны</a></li>
-        <li><a href="#faq">Вопросы и ответы</a></li>
-        <li><a href="#sources">Источники</a></li>
+        <li><a href="#about"><span class="toc-num">1.</span>Что такое карта ПВЗ для открытия</a></li>
+        <li><a href="#wb"><span class="toc-num">2.</span>Карта ПВЗ Вайлдберриз</a></li>
+        <li><a href="#ozon"><span class="toc-num">3.</span>Карта ПВЗ Ozon</a></li>
+        <li><a href="#market"><span class="toc-num">4.</span>Карта ПВЗ Яндекс Маркета</a></li>
+        <li><a href="#compare"><span class="toc-num">5.</span>Сравнение площадок</a></li>
+        <li><a href="#algorithm"><span class="toc-num">6.</span>Алгоритм выбора локации</a></li>
+        <li><a href="#mistakes"><span class="toc-num">7.</span>Ошибки при выборе зоны</a></li>
+        <li><a href="#faq"><span class="toc-num">8.</span>Вопросы и ответы</a></li>
+        <li><a href="#sources"><span class="toc-num">9.</span>Источники</a></li>
       </ol>
     </aside>
 
     <main>
-
-    <section id="what">
-      <h2>Что такое карта ПВЗ для открытия пункта</h2>
-      <p>Когда речь заходит о «карте ПВЗ», чаще всего имеют в виду карту пунктов выдачи для покупателей. Но у каждой крупной площадки есть и второй инструмент — <b>карта локаций для партнёров</b>: она показывает, где площадке нужны новые пункты выдачи, а где открытие уже нецелесообразно.</p>
+      <h2 id="about">Что такое карта ПВЗ для открытия пункта</h2>
+      <p>Когда речь заходит о «карте ПВЗ», чаще всего имеют в виду карту пунктов выдачи для покупателей. Но у каждой крупной площадки есть и второй инструмент — карта локаций для партнёров: она показывает, где площадке нужны новые пункты выдачи, а где открытие уже нецелесообразно.</p>
       <p>Такая карта решает главную задачу на старте — не открывать точку там, где зона уже перенасыщена. Площадка заинтересована в равномерной сети: если в вашем районе уже стоит несколько ПВЗ в пешей доступности, заявку на соседнюю локацию скорее всего не согласуют.</p>
       <p>Логика у всех трёх карт похожая: вы выбираете город и район, а сервис показывает зоны с цветовой индикацией — где открытие приветствуется, где возможно, а где уже закрыто. Различия — в деталях: форматы пунктов, размер платежей, требования к помещению и система вознаграждения.</p>
-    </section>
 
-    <section id="wb">
-      <h2><span class="tag">Площадка 1</span>Карта ПВЗ Вайлдберриз</h2>
-      <p>Официальная карта свободных локаций для открытия пунктов размещена на сервисе <b>pvz.wb.ru</b> — это партнёрский портал Wildberries. Карта делит города на сектора, и по каждому сектору площадка сразу показывает потребность в новых точках.</p>
-
+      <h2 id="wb">Карта ПВЗ Вайлдберриз</h2>
+      <p>Официальная карта свободных локаций для открытия пунктов размещена на сервисе <a href="https://pvz.wb.ru">pvz.wb.ru</a> — это партнёрский портал Wildberries. Карта делит города на сектора, и по каждому сектору площадка сразу показывает потребность в новых точках.</p>
       <h3>Как читать карту секторов</h3>
       <ul>
         <li><b>Цвет сектора</b> — общая индикация потребности: чем «теплее» зона, тем охотнее площадка согласует открытие.</li>
         <li><b>Восклицательный знак</b> — в секторе есть пункты, но они не справляются с потоком заказов: перегружены очередями или лимитами.</li>
         <li><b>Молния</b> — в секторе нет пунктов выдачи, но заказы туда есть: площадка прямо приглашает партнёров занять локацию.</li>
       </ul>
-
       <h3>Форматы пунктов Вайлдберриз</h3>
-      <div class="tblwrap"><table>
+      <div class="table-wrap">
+      <table>
         <tr><th>Формат</th><th>Платёж</th><th>Кому подходит</th></tr>
-        <tr><td>Стандартный ПВЗ</td><td>50 000 ₽ обеспечительный платёж, возвращается после открытия</td><td>Помещение от 30 м² в городах любого размера</td></tr>
-        <tr><td>Упрощённый формат</td><td>Сниженный платёж</td><td>Населённые пункты до 5 000 жителей и города-миллионники — условия уточняются на карте</td></tr>
-        <tr><td>ПВЗ «На дому»</td><td>Без обеспечительного платежа</td><td>Выдача из жилого помещения или частного дома, минимальные вложения</td></tr>
-      </table></div>
+        <tr><td><b>Стандартный ПВЗ</b></td><td>50 000 &#8381; обеспечительный платёж — возвращается на счёт, с которого внесён, при открытии точки за 30 дней</td><td>Помещение от 30 м&#178; в городах любого размера</td></tr>
+        <tr><td><b>Упрощённый формат</b></td><td>5 000 &#8381; с тем же условием возврата при открытии за 30 дней</td><td>Населённые пункты до 5 000 жителей или города от 300 000 жителей</td></tr>
+        <tr><td><b>ПВЗ «На дому»</b></td><td>Без обеспечительного платежа</td><td>Любое помещение, кроме СНТ; формат действует в населённых пунктах до 5 000 жителей</td></tr>
+      </table>
+      </div>
+      <p>По данным самой площадки, средняя окупаемость точки — от 5 месяцев; срок зависит от локации, трафика и формата пункта. Сектор на карте закрепляется за партнёром: подать заявку можно прямо из карточки локации.</p>
 
-      <p>По данным самой площадки, средняя окупаемость точки — от 5 месяцев, при этом срок зависит от локации, трафика и формата пункта. Сектор на карте закрепляется за партнёром: подать заявку можно прямо из карточки локации.</p>
-    </section>
-
-    <section id="ozon">
-      <h2><span class="tag">Площадка 2</span>Карта ПВЗ Ozon</h2>
-      <p>У Ozon карта локаций для партнёров работает в личном кабинете на <b>partner.ozon.ru</b>. Зоны на карте выглядят как соты — шестиугольные ячейки, каждая со своим статусом.</p>
-
+      <h2 id="ozon">Карта ПВЗ Ozon</h2>
+      <p>У Ozon карта локаций для партнёров работает в личном кабинете на <a href="https://partner.ozon.ru">partner.ozon.ru</a>. Зоны на карте выглядят как соты — шестиугольные ячейки, каждая со своим статусом.</p>
       <h3>Как устроена карта сот</h3>
       <ul>
         <li><b>Занятые соты</b> — в ячейке уже работает пункт выдачи Ozon: открытие второго не согласуют.</li>
         <li><b>Свободные соты</b> — зона открыта для заявок: можно выбирать локацию и подавать документы.</li>
         <li><b>Приоритетные зоны</b> — Ozon особенно нуждается в пунктах: площадка даёт расширенную поддержку на старте.</li>
       </ul>
-
-      <p>Между пунктами Ozon выдерживается дистанция около <b>250 метров</b> — это защищает партнёра от внутренней конкуренции: рядом с вашей точкой площадка не откроет вторую.</p>
-
+      <p>Между пунктами Ozon выдерживается дистанция около 250 метров — это защищает партнёра от внутренней конкуренции: рядом с вашей точкой площадка не откроет вторую.</p>
       <h3>Условия для партнёров Ozon в 2026 году</h3>
       <ul>
         <li>Открыть ПВЗ могут <b>ИП и ООО</b> — самозанятые не подходят.</li>
-        <li>С 1 октября 2026 года действует единая система тарифов: базовое вознаграждение за выдачу плюс надбавки за дополнительные услуги, максимум <b>250 ₽ за товар</b>.</li>
+        <li>С 1 октября 2026 года действует <b>единая система тарифов</b>: базовое вознаграждение за выдачу плюс надбавки за дополнительные услуги, максимум 250 &#8381; за товар.</li>
         <li>Надбавки пересчитываются 25-го числа каждого месяца — тарифы гибкие и зависят от работы точки.</li>
-        <li>Требования к помещению, брендированию и оборудованию — в справочном разделе docs.ozon.ru.</li>
+        <li>Требования к помещению, брендированию и оборудованию — в справочном разделе <a href="https://docs.ozon.ru">docs.ozon.ru</a>.</li>
       </ul>
-    </section>
 
-    <section id="ym">
-      <h2><span class="tag">Площадка 3</span>Карта ПВЗ Яндекс Маркета</h2>
-      <p>У Яндекс Маркета карта локаций встроена в личный кабинет партнёра на <b>logistics.market.yandex.ru</b>. Сервис показывает <b>рекомендованные зоны</b> — районы, где Маркету нужны новые пункты выдачи. Открываться вне рекомендованных зон в форматах с поддержкой площадки нельзя.</p>
-
+      <h2 id="market">Карта ПВЗ Яндекс Маркета</h2>
+      <p>У Яндекс Маркета карта локаций встроена в личный кабинет партнёра на <a href="https://logistics.market.yandex.ru">logistics.market.yandex.ru</a>. Сервис показывает рекомендованные зоны — районы, где Маркету нужны новые пункты выдачи. Открываться вне рекомендованных зон в форматах с поддержкой площадки нельзя.</p>
       <h3>Форматы пунктов Яндекс Маркета</h3>
-      <div class="tblwrap"><table>
+      <div class="table-wrap">
+      <table>
         <tr><th>Формат</th><th>Особенности</th></tr>
-        <tr><td>«Бренд»</td><td>Фирменный ПВЗ в рекомендованной зоне: полное брендирование, поддержка площадки на старте, вознаграждение повышенное</td></tr>
-        <tr><td>«Вместе»</td><td>Пункт внутри вашего действующего бизнеса: от 14 м², вознаграждение до 2,5% от объёма выданных заказов, максимум 250 ₽ за товар</td></tr>
-        <tr><td>«Лёгкий старт»</td><td>Облегчённые требования к помещению и оснащению — вход в партнёрство с минимальными вложениями</td></tr>
-      </table></div>
-
+        <tr><td><b>«Бренд»</b></td><td>Фирменный ПВЗ в рекомендованной зоне: полное брендирование, поддержка площадки на старте, вознаграждение повышенное</td></tr>
+        <tr><td><b>«Вместе»</b></td><td>Пункт внутри вашего действующего бизнеса: от 14 м&#178;, вознаграждение до 2,5% от объёма выданных заказов, максимум 250 &#8381; за товар</td></tr>
+        <tr><td><b>«Лёгкий старт»</b></td><td>Облегчённые требования к помещению и оснащению — вход в партнёрство с минимальными вложениями</td></tr>
+      </table>
+      </div>
       <p>Особенность Маркета — гибридный формат «Вместе»: пункт выдачи открывается внутри работающего магазина, кофейни или сервиса, а выдача заказов становится дополнительной выручкой существующей точки.</p>
-    </section>
 
-    <section id="compare">
-      <h2>Сравнение карт ПВЗ трёх площадок</h2>
-      <div class="tblwrap"><table>
+      <h2 id="compare">Сравнение карт ПВЗ трёх площадок</h2>
+      <div class="table-wrap">
+      <table>
         <tr><th>Параметр</th><th>Вайлдберриз</th><th>Ozon</th><th>Яндекс Маркет</th></tr>
         <tr><td>Карта локаций</td><td>pvz.wb.ru, сектора</td><td>Кабинет на partner.ozon.ru, соты</td><td>Кабинет на logistics.market.yandex.ru</td></tr>
-        <tr><td>Обеспечительный платёж</td><td>50 000 ₽ стандартный формат</td><td>Платёж за закрепление локации, сумма в заявке</td><td>Зависит от формата</td></tr>
-        <tr><td>Минимальная площадь</td><td>от 30 м² стандарт</td><td>По требованиям площадки</td><td>от 14 м² в формате «Вместе»</td></tr>
-        <tr><td>Вознаграждение</td><td>Процент от выдачи по сектору</td><td>Базовый тариф + надбавки, до 250 ₽ за товар</td><td>До 2,5% в «Вместе», до 250 ₽ за товар</td></tr>
-        <tr><td>Кто может открыть</td><td>ИП, ООО, самозанятые в «На дому»</td><td>ИП и ООО</td><td>ИП и ООО</td></tr>
+        <tr><td>Обеспечительный платёж</td><td>50 000 &#8381; стандартный формат, 5 000 &#8381; упрощённый</td><td>Возвратный платёж за закрепление локации, сумма видна в заявке</td><td>Зависит от формата</td></tr>
+        <tr><td>Минимальная площадь</td><td>от 30 м&#178; стандарт</td><td>По требованиям площадки</td><td>от 14 м&#178; в формате «Вместе»</td></tr>
+        <tr><td>Вознаграждение</td><td>Процент от выдачи по сектору</td><td>Базовый тариф + надбавки, до 250 &#8381; за товар</td><td>До 2,5% в «Вместе», до 250 &#8381; за товар</td></tr>
+        <tr><td>Кто может открыть</td><td>ИП и ООО, в «На дому» — гибкие условия</td><td>ИП и ООО</td><td>ИП и ООО</td></tr>
         <tr><td>Форматы</td><td>Стандарт, упрощённый, «На дому»</td><td>Единая сеть ПВЗ</td><td>«Бренд», «Вместе», «Лёгкий старт»</td></tr>
-      </table></div>
-    </section>
-
-    <section id="algorithm">
-      <h2>Алгоритм выбора локации: 5 шагов</h2>
-      <div class="steps">
-        <div class="step"><b>Откройте официальную карту.</b> pvz.wb.ru для Вайлдберриз, partner.ozon.ru для Ozon или кабинет партнёра Маркета. Сторонние карты-агрегаторы не показывают актуальную потребность площадок.</div>
-        <div class="step"><b>Найдите свободную или приоритетную зону.</b> Ориентируйтесь на значки и цвета: молния у ВБ и приоритетные соты у Ozon — зоны с максимальной поддержкой.</div>
-        <div class="step"><b>Проверьте район на местности.</b> Пешеходный трафик, парковка, конкуренты-постаматы, соцдем окружения. Карта показывает потребность площадки, но не трафик у конкретного дома.</div>
-        <div class="step"><b>Подберите помещение под требования формата.</b> Площадь, отдельный вход, зона выдачи и хранения — требования у каждого формата свои.</div>
-        <div class="step"><b>Подайте заявку из карточки локации.</b> После согласования площадка пришлёт договор, брендбук и чек-лист запуска — до оплаты обеспечительного платежа.</div>
+      </table>
       </div>
-    </section>
 
-    <section id="mistakes">
-      <h2>Ошибки при выборе зоны по карте ПВЗ</h2>
+      <h2 id="algorithm">Алгоритм выбора локации: 5 шагов</h2>
+      <div class="steps">
+        <div class="step"><div class="step-body"><div class="step-title">Откройте официальную карту</div>pvz.wb.ru для Вайлдберриз, partner.ozon.ru для Ozon или кабинет партнёра Маркета. Сторонние карты-агрегаторы не показывают актуальную потребность площадок.</div></div>
+        <div class="step"><div class="step-body"><div class="step-title">Найдите свободную или приоритетную зону</div>Ориентируйтесь на значки и цвета: молния у ВБ и приоритетные соты у Ozon — зоны с максимальной поддержкой.</div></div>
+        <div class="step"><div class="step-body"><div class="step-title">Проверьте район на местности</div>Пешеходный трафик, парковка, конкуренты-постаматы, соцдем окружения. Карта показывает потребность площадки, но не трафик у конкретного дома.</div></div>
+        <div class="step"><div class="step-body"><div class="step-title">Подберите помещение под требования формата</div>Площадь, отдельный вход, зона выдачи и хранения — требования у каждого формата свои.</div></div>
+        <div class="step"><div class="step-body"><div class="step-title">Подайте заявку из карточки локации</div>После согласования площадка пришлёт договор, брендбук и чек-лист запуска — до оплаты обеспечительного платежа.</div></div>
+      </div>
+
+      <h2 id="mistakes">Ошибки при выборе зоны по карте ПВЗ</h2>
       <ul>
         <li><b>Выбор зоны «на глазок».</b> Открытие без карты в перенасыщенном секторе — самая частая причина слабой выручки: площадка не ограничит выдачу конкурентами рядом.</li>
         <li><b>Игнорирование значков на карте ВБ.</b> Восклицательный знак и молния — это не декор, а прямая подсказка: где пункты перегружены, а где точки нет вовсе.</li>
         <li><b>Заявка до проверки помещения.</b> Платёж и документы идут после согласования локации — если помещение не проходит по требованиям, вы потеряете время.</li>
-        <li><b>Ставка только на вознаграждение за выдачу.</b> Сравнивайте площадки по совокупности: тарифы, надбавки, поддержка на старте, требования к помещению и формат вашого бизнеса.</li>
+        <li><b>Ставка только на вознаграждение за выдачу.</b> Сравнивайте площадки по совокупности: тарифы, надбавки, поддержка на старте, требования к помещению и формат вашего бизнеса.</li>
         <li><b>Устаревшие цифры.</b> Условия площадок меняются несколько раз в год — перед заявкой сверяйте данные с офертой и личным кабинетом.</li>
       </ul>
-    </section>
 
-    <section id="faq">
-      <h2>Вопросы и ответы</h2>
-      <details open>
+      <h2 id="faq">Вопросы и ответы</h2>
+      <details>
         <summary>Где посмотреть карту свободных локаций ПВЗ Вайлдберриз?</summary>
         <p>На партнёрском портале pvz.wb.ru. Карта показывает сектора с индикацией потребности: перегруженные пункты отмечены восклицательным знаком, свободные зоны — молнией.</p>
       </details>
@@ -312,48 +307,41 @@ footer .f2{color:#5b6880;font-size:13px;margin-top:12px}
       </details>
       <details>
         <summary>Возвращается ли обеспечительный платёж?</summary>
-        <p>Да: 50 000 ₽ за стандартный ПВЗ Вайлдберриз возвращаются после открытия точки. Условия по остальным форматам и площадкам — в договоре перед подписанием.</p>
+        <p>Да: 50 000 &#8381; за стандартный ПВЗ Вайлдберриз возвращаются на счёт, с которого внесён платёж, при открытии точки за 30 дней. Условия по остальным форматам и площадкам — в договоре перед подписанием.</p>
       </details>
-    </section>
 
-    <section id="sources">
-      <h2>Источники</h2>
-      <div class="sources">
-        <ul>
-          <li>Партнёрская программа и карта локаций Вайлдберриз — <a href="https://pvz.wb.ru" target="_blank" rel="noopener">pvz.wb.ru</a></li>
-          <li>Партнёрская программа Ozon, карта зон — <a href="https://partner.ozon.ru" target="_blank" rel="noopener">partner.ozon.ru</a></li>
-          <li>Тарифы ПВЗ Ozon — <a href="https://docs.ozon.ru" target="_blank" rel="noopener">docs.ozon.ru</a></li>
-          <li>Партнёрская программа Яндекс Маркета — <a href="https://logistics.market.yandex.ru" target="_blank" rel="noopener">logistics.market.yandex.ru</a></li>
-        </ul>
-      </div>
-    </section>
+      <h2 id="sources">Источники</h2>
+      <ul>
+        <li>Партнёрская программа и карта локаций Вайлдберриз — <a href="https://pvz.wb.ru">pvz.wb.ru</a></li>
+        <li>Партнёрская программа Ozon, карта зон — <a href="https://partner.ozon.ru">partner.ozon.ru</a></li>
+        <li>Тарифы ПВЗ Ozon — <a href="https://docs.ozon.ru/legal/partners/pickup/ru/pvz-tariff/">docs.ozon.ru</a></li>
+        <li>Партнёрская программа Яндекс Маркета — <a href="https://logistics.market.yandex.ru">logistics.market.yandex.ru</a></li>
+      </ul>
 
-    <section>
-      <h2>Читайте также</h2>
-      <div class="alsoread">
-        <div class="ar-card">
-          <span class="badge">ПВЗ</span>
-          <h3>Как открыть пункт выдачи Ozon в 2026 году</h3>
+      <div class="read-also">
+        <div class="ra-card">
+          <div class="ra-tag">ПВЗ</div>
+          <h3><a href="https://komplektip.ru/pvz-ozon-2026.html">Как открыть пункт выдачи Ozon в 2026 году</a></h3>
           <p>Требования к помещению, платежи, партнёрская программа и этапы запуска — в подробном гайде.</p>
-          <a href="https://komplektip.ru/pvz-ozon-2026.html">Читать статью</a>
+          <a class="ra-link" href="https://komplektip.ru/pvz-ozon-2026.html">Читать статью</a>
         </div>
-        <div class="ar-card">
-          <span class="badge">ПВЗ</span>
-          <h3>Как открыть ПВЗ Wildberries: полная инструкция</h3>
+        <div class="ra-card">
+          <div class="ra-tag">ПВЗ</div>
+          <h3><a href="https://komplektip.ru/pvz-wildberries-gaid-2026.html">Как открыть ПВЗ Wildberries: полная инструкция</a></h3>
           <p>Форматы партнёрства, брендбук, видеонаблюдение и активация точки — по официальному регламенту.</p>
-          <a href="https://komplektip.ru/pvz-wildberries-gaid-2026.html">Читать статью</a>
+          <a class="ra-link" href="https://komplektip.ru/pvz-wildberries-gaid-2026.html">Читать статью</a>
         </div>
       </div>
-    </section>
-
     </main>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <div class="f1">Наш канал в Дзене: <a href="https://dzen.ru/komplektip" target="_blank" rel="noopener">dzen.ru/komplektip</a> &nbsp;·&nbsp; Вопросы и поддержка: <a href="https://t.me/komplekt_ip" target="_blank" rel="noopener">Telegram @komplekt_ip</a></div>
-    <div class="f2">Информация носит справочный характер и не является юридической консультацией. © КомплектИП</div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-links">
+      Наш канал в Дзене: <a href="https://dzen.ru/komplektip" target="_blank" rel="noopener">dzen.ru/komplektip</a><span class="sep">·</span>Вопросы и поддержка: <a href="https://t.me/komplekt_ip" target="_blank" rel="noopener">Telegram @komplekt_ip</a>
+    </div>
+    <div class="foot-copy">Информация носит справочный характер и не является юридической консультацией. © КомплектИП</div>
   </div>
 </footer>
 
