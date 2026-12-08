@@ -39,27 +39,22 @@ header{position:sticky;top:0;z-index:50;background:rgba(8,11,18,.75);backdrop-fi
 /* hero */
 .hero{padding:96px 0 72px;text-align:center;position:relative}
 .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
-.chip{display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:999px;border:1px solid var(--line2);color:var(--mut);font-size:14px;background:rgba(255,255,255,.03);text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s,color .2s}
-.chip:hover{transform:translateY(-2px);color:var(--txt)}
-.chip.blog-btn{background:var(--grad);color:#fff;font-weight:800;border-color:transparent;padding:11px 24px;font-size:15px;box-shadow:0 8px 28px rgba(255,90,26,.45)}
-.chip.blog-btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 14px 40px rgba(255,90,26,.6)}
-.chip.blog-btn svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.chip.c-own{border-color:rgba(255,179,71,.45)}.chip.c-own:hover{border-color:var(--acc2);box-shadow:0 6px 20px rgba(255,179,71,.2)}
-.chip.c-wb{border-color:rgba(203,17,171,.5);color:#e56ee0}.chip.c-wb:hover{border-color:#cb11ab;box-shadow:0 6px 20px rgba(203,17,171,.25)}
-.chip.c-oz{border-color:rgba(0,91,255,.55);color:#5a9bff}.chip.c-oz:hover{border-color:#005BFF;box-shadow:0 6px 20px rgba(0,91,255,.3)}
-.chip.c-ym{border-color:rgba(252,213,80,.45);color:#f5d45a}.chip.c-ym:hover{border-color:#fcd55a;box-shadow:0 6px 20px rgba(252,213,80,.2)}
-
-/* блог-карточка в hero */
-.blog-promo{margin:46px auto 0;max-width:760px;background:linear-gradient(135deg,rgba(255,122,26,.12),rgba(255,77,109,.07));
-  border:1px solid rgba(255,122,26,.35);border-radius:var(--r);padding:28px 30px;position:relative;overflow:hidden;text-align:left}
-.blog-promo::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--acc2),transparent)}
-.blog-promo .bp-eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);margin-bottom:8px}
-.blog-promo h3{font-size:22px;margin-bottom:8px}
-.blog-promo p{color:var(--mut);font-size:15px;margin-bottom:18px;max-width:none}
-.blog-promo a{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:15px;text-decoration:none;
-  background:var(--grad);padding:12px 26px;border-radius:12px;box-shadow:0 8px 24px rgba(255,90,26,.35);transition:transform .2s,box-shadow .2s}
-.blog-promo a:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(255,90,26,.5)}
-.blog-promo a svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.chip{padding:9px 18px;border-radius:999px;border:1px solid var(--line2);color:var(--mut);font-size:14px;background:rgba(255,255,255,.03)}
+.chip.on{color:var(--txt);border-color:var(--acc);background:rgba(255,122,26,.10);font-weight:700}
+a.chip{text-decoration:none;transition:transform .2s,border-color .2s,background .2s,box-shadow .2s}
+a.chip:hover{transform:translateY(-3px)}
+.chip-blog{color:#fff;border-color:transparent;background:var(--grad);font-weight:700;box-shadow:0 8px 28px rgba(255,77,45,.35)}
+.chip-blog .arr{display:inline-block;margin-left:4px;transition:transform .2s}
+.chip-blog:hover{box-shadow:0 12px 36px rgba(255,77,45,.5)}
+.chip-blog:hover .arr{transform:translateX(3px)}
+.chip-pvz{color:#ffb347;border-color:rgba(255,179,71,.45)}
+.chip-pvz:hover{border-color:#ffb347;background:rgba(255,179,71,.10)}
+.chip-wb{color:#ff6fa5;border-color:rgba(231,42,132,.5)}
+.chip-wb:hover{border-color:#e72a84;background:rgba(231,42,132,.10)}
+.chip-ozon{color:#66a9ff;border-color:rgba(0,91,255,.55)}
+.chip-ozon:hover{border-color:#4a9eff;background:rgba(0,91,255,.14)}
+.chip-ym{color:#ffd54a;border-color:rgba(255,204,0,.4)}
+.chip-ym:hover{border-color:#ffcc00;background:rgba(255,204,0,.08)}
 .hero h1{font-size:clamp(34px,6vw,64px);margin-bottom:26px}
 .hero h1 em{font-style:normal;background:linear-gradient(90deg,#ffb347,#ff5c2b);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{color:var(--mut);max-width:680px;margin:0 auto 36px;font-size:18px}
@@ -169,6 +164,15 @@ footer h4{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(
   .g4,.shelf,.steps{grid-template-columns:repeat(2,1fr)}
   .fgrid{grid-template-columns:1fr}
 }
+.bloghero{display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:760px;margin:36px auto 0;padding:22px 26px;border-radius:20px;
+  background:linear-gradient(135deg,rgba(255,122,26,.16),rgba(255,92,43,.06));border:1px solid rgba(255,122,26,.45);text-decoration:none}
+.bh-l{display:flex;flex-direction:column;gap:6px;text-align:left}
+.bh-tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ffb347;font-weight:700}
+.bloghero b{font-size:20px;color:var(--txt)}
+.bloghero .bh-l span:last-child{font-size:14px;color:var(--mut)}
+.bh-btn{white-space:nowrap;background:var(--grad);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:12px;box-shadow:0 8px 24px rgba(255,77,45,.35);transition:transform .2s}
+.bloghero:hover .bh-btn{transform:translateX(4px)}
+@media(max-width:640px){.bloghero{flex-direction:column;align-items:stretch;text-align:center}.bh-l{text-align:center}.bh-btn{display:block;text-align:center}}
 @media(max-width:640px){
   .g2,.g4,.shelf,.steps,.cmp{grid-template-columns:1fr}
   section{padding:64px 0}
@@ -190,13 +194,13 @@ footer h4{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(
 
 <div class="hero wrap">
   <div class="chips">
-    <a class="chip blog-btn" href="blog.html">Блог<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <a class="chip c-own" href="blog-oformlenie-operatora-pvz.html" target="_blank">Для владельцев пунктов выдачи</a>
-    <a class="chip c-wb" href="pvz-wildberries-gaid-2026.html" target="_blank">Wildberries</a>
-    <a class="chip c-oz" href="pvz-ozon-2026.html" target="_blank">Ozon</a>
-    <a class="chip c-ym" href="blog-yandex-market-pvz-2026.html" target="_blank">Яндекс Маркет</a>
+    <a class="chip chip-blog" href="blog.html">Блог <span class="arr">&rarr;</span></a>
+    <a class="chip chip-pvz" href="blog-oformlenie-operatora-pvz.html">Для владельцев пунктов выдачи</a>
+    <a class="chip chip-wb" href="blog-skolko-stoit-pvz-2026.html">Wildberries</a>
+    <a class="chip chip-ozon" href="pvz-ozon-2026.html">Ozon</a>
+    <a class="chip chip-ym" href="blog-yandex-market-pvz-2026.html">Яндекс Маркет</a>
   </div>
-  <h1>Нанимаете оператора в ПВЗ?<br>Не попадите на <em>штраф 5 000 ₽</em> и путаницу с выплатами</h1>
+  <h1>Нанимаете оператора в ПВЗ?<br>Не попадите на <em>штраф 5&nbsp;000&nbsp;₽</em> и путаницу с выплатами</h1>
   <p>Готовый комплект для владельцев ПВЗ: 6 шаблонов документов + 2 гайда: «Оформление за 3 дня» и «Финансы без рисков». Подставили данные оператора — распечатали. Работает в первый же день.</p>
   <a class="cta" href="product-otkrytie-pvz-2026.html">Получить комплект за 1490 ₽</a>
   <div class="micro">Одна цена, без подписок и доплат · чек прилагается</div>
@@ -206,12 +210,14 @@ footer h4{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(
     <div class="stat"><b>+1</b><span>бонус-разбор</span></div>
     <div class="stat"><b>1490 ₽</b><span>за всё, без доплат</span></div>
   </div>
-  <div class="blog-promo rv">
-    <div class="bp-eyebrow">Блог для владельцев ПВЗ</div>
-    <h3>Практика без воды: штрафы, возвраты, оформление и деньги</h3>
-    <p>16 статей по реальным кейсам: как оформить оператора за 3 дня, что проверяет трудовая инспекция, кто платит за возвраты и сколько остаётся владельцу. Новые материалы — каждую неделю.</p>
-    <a href="blog.html">Читать блог<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-  </div>
+  <a class="bloghero rv" href="blog.html">
+    <div class="bh-l">
+      <span class="bh-tag">Блог</span>
+      <b>Блог для владельцев ПВЗ</b>
+      <span>Практика: оформление операторов, штрафы, возвраты и деньги — без воды, только то, что можно применить сегодня.</span>
+    </div>
+    <span class="bh-btn">Читать блог &rarr;</span>
+  </a>
 </div>
 
 <section>
@@ -375,7 +381,7 @@ footer h4{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(
       </div>
       <div>
         <h4>Контакты</h4>
-        <p>Вопросы и поддержка: Telegram @komplekt_ip · почта info.komplekt_ip@mail.ru</p>
+        <p>Вопросы и поддержка: Telegram @komplekt_ip · почта info.komplekt_ip@mail.ru · <a href="https://dzen.ru/komplektip">наш Дзен</a></p>
         <h4 style="margin-top:22px">Условия использования (оферта)</h4>
         <p class="legal">1. Комплект и отдельные шаблоны предоставляются для личного использования в вашей предпринимательской деятельности. 2. Запрещается передавать файлы третьим лицам, публиковать их в открытых источниках, перепродавать или использовать для создания собственных продуктов. 3. Допускается заполнять шаблоны данными ваших сотрудников, адаптировать формулировки под свою ситуацию, печатать любое количество копий для нужд вашего бизнеса. 4. Комплект актуален на дату покупки. Обновления при изменении законодательства доступны покупателям комплекта. 5. Комплект — практический инструмент, а не индивидуальная юридическая консультация.</p>
         <h4 style="margin-top:22px">Политика конфиденциальности</h4>
